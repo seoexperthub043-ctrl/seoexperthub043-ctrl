@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm John Alison
 
-<!--
-**seoexperthub043-ctrl/seoexperthub043-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on compliant advertising for peptide, pharmacy, supplement, and health brands across Google, Meta, and TikTok.
 
-Here are some ideas to get you started:
+### What I focus on
+- Ad policy and creative review for restricted health categories
+- Campaign structure, testing, and optimization
+- Landing page and offer alignment with platform policies
+- Practical notes on keeping health-brand campaigns compliant
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Links
+- Peptads: https://peptads.com
+- BioAds Agency: https://bioadsagency.com
